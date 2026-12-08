@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" width="900" height="412" role="img" aria-label="PeterYouseph terminal profile card with black tech cat">
+  <title>José Pedro Cândido Lopes Peres (PeterYouseph) — Terminal Profile</title>
+  <defs>
+    <linearGradient id="screenGlow" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    .title { font-size: 12px; font-weight: 500; }
+    .pill-text { font-size: 10.5px; font-weight: 600; letter-spacing: 0.4px; }
+    .cmd { font-size: 13px; }
+    .header { font-size: 14px; font-weight: 700; }
+    .key { font-size: 13px; font-weight: 700; }
+    .val { font-size: 13px; font-weight: 400; }
+    .muted { font-size: 13px; font-weight: 400; }
+    .micro { font-size: 10.5px; font-weight: 500; letter-spacing: 0.3px; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes sweepWave {
+      0% { stroke-dashoffset: 330; }
+      100% { stroke-dashoffset: -330; }
+    }
+    @keyframes catBlink {
+      0%, 92%, 100% { transform: scaleY(1); }
+      96% { transform: scaleY(0.12); }
+    }
+    @keyframes pawTapA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.2px); }
+    }
+    @keyframes pawTapB {
+      0%, 100% { transform: translateY(-2px); }
+      50% { transform: translateY(0.4px); }
+    }
+    @keyframes tailSway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-4deg); }
+    }
+
+    .cursor {
+      animation: blink 1.1s step-end infinite;
+    }
+    .status-dot {
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+    .wave-active {
+      stroke-dasharray: 96 234;
+      stroke-dashoffset: 330;
+      animation: sweepWave 3.8s linear infinite;
+    }
+    .cat-eyes {
+      transform-origin: 125px 162.5px;
+      animation: catBlink 4.6s ease-in-out infinite;
+    }
+    .paw-a {
+      animation: pawTapA 0.75s ease-in-out infinite;
+    }
+    .paw-b {
+      animation: pawTapB 0.75s ease-in-out infinite;
+    }
+    .cat-tail {
+      transform-origin: 88px 228px;
+      animation: tailSway 3.4s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .status-dot, .wave-active, .cat-eyes, .paw-a, .paw-b, .cat-tail {
+        animation: none;
+      }
+      .wave-active {
+        stroke-dasharray: none;
+        stroke-dashoffset: 0;
+      }
+    }
+  </style>
+
+  <!-- Terminal Window Frame -->
+  <rect x="4" y="4" width="892" height="404" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2" />
+
+  <!-- Title Bar -->
+  <path d="M 16 4 H 884 Q 896 4 896 16 V 40 H 4 V 16 Q 4 4 16 4 Z" fill="#f6f8fa" />
+  <line x1="4" y1="40" x2="896" y2="40" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Window Controls -->
+  <circle cx="26" cy="22" r="5.5" fill="#ff5f56" />
+  <circle cx="45" cy="22" r="5.5" fill="#ffbd2e" />
+  <circle cx="64" cy="22" r="5.5" fill="#27c93f" />
+
+  <!-- Window Title -->
+  <text x="450" y="26" text-anchor="middle" class="mono title" fill="#57606a">peteryouseph@ufms: ~/portfolio — zsh</text>
+
+  <!-- Live Status Pill -->
+  <rect x="786" y="11" width="94" height="22" rx="11" fill="#dafbe1" stroke="#4ac26b" stroke-width="0.9" />
+  <circle cx="801" cy="22" r="3.5" fill="#1a7f37" class="status-dot" />
+  <text x="811" y="25.5" class="mono pill-text" fill="#1a7f37">ONLINE</text>
+
+  <!-- Command Prompt Header -->
+  <text x="28" y="68" class="mono cmd">
+    <tspan fill="#1a7f37" font-weight="700">❯ </tspan><tspan fill="#1f2328" font-weight="600">neofetch</tspan><tspan fill="#0969da"> --profile</tspan><tspan fill="#57606a"> --user peteryouseph</tspan>
+  </text>
+  <text x="872" y="68" text-anchor="end" class="mono micro" fill="#6e7781">[exit 0 · 14ms]</text>
+  <line x1="28" y1="82" x2="872" y2="82" stroke="#eaeef2" stroke-width="1" />
+
+  <!-- Left Column: Animated Black Tech Cat + Biomedical Signal Trace -->
+  <g>
+    <!-- Mini Terminal Stage for Black Tech Cat -->
+    <rect x="44" y="100" width="234" height="148" rx="9" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+    <line x1="44" y1="120" x2="278" y2="120" stroke="#eaeef2" stroke-width="1" />
+    <text x="54" y="113.5" class="mono micro" fill="#57606a">~/tech_cat.sh</text>
+    <text x="268" y="113.5" text-anchor="end" class="mono micro" fill="#0969da">&lt;/&gt;</text>
+
+    <!-- Soft ambient monitor glow toward cat -->
+    <polygon points="196,150 142,156 142,188 196,192" fill="url(#screenGlow)" />
+
+    <!-- Desk Surface -->
+    <line x1="56" y1="234" x2="266" y2="234" stroke="#afb8c1" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Black Cat Tail (gentle sway) -->
+    <g class="cat-tail">
+      <path d="M 88 228 C 68 226, 62 206, 72 192 C 77 185, 84 188, 82 195" fill="none" stroke="#0d1117" stroke-width="8" stroke-linecap="round" />
+      <path d="M 88 228 C 68 226, 62 206, 72 192 C 77 185, 84 188, 82 195" fill="none" stroke="#181c23" stroke-width="5.8" stroke-linecap="round" />
+    </g>
+
+    <!-- Black Cat Body -->
+    <path d="M 86 233 L 86 204 C 86 190, 98 184, 114 184 C 129 184, 138 193, 141 210 L 143 233 Z" fill="#181c23" stroke="#0d1117" stroke-width="1.2" stroke-linejoin="round" />
+    <!-- Subtle chest sheen -->
+    <ellipse cx="122" cy="212" rx="9" ry="13" fill="#2d333f" opacity="0.55" />
+
+    <!-- Black Cat Ears -->
+    <polygon points="94,154 91,131 112,145" fill="#181c23" stroke="#0d1117" stroke-width="1.2" stroke-linejoin="round" />
+    <polygon points="96,150 95,137 107,146" fill="#e06c9f" opacity="0.82" />
+    <polygon points="122,145 140,131 141,154" fill="#181c23" stroke="#0d1117" stroke-width="1.2" stroke-linejoin="round" />
+    <polygon points="126,146 137,137 137,150" fill="#e06c9f" opacity="0.82" />
+
+    <!-- Headset Band -->
+    <path d="M 91 163 C 89 125, 145 125, 143 163" fill="none" stroke="#bcc5ce" stroke-width="3.4" stroke-linecap="round" />
+
+    <!-- Black Cat Head -->
+    <rect x="92" y="144" width="50" height="42" rx="18" fill="#181c23" stroke="#0d1117" stroke-width="1.2" />
+
+    <!-- Expressive Golden Cat Eyes (behind prescription lenses) -->
+    <g class="cat-eyes">
+      <circle cx="115.2" cy="162.5" r="3.1" fill="#eab308" />
+      <ellipse cx="115.9" cy="162.5" rx="1.1" ry="2.2" fill="#0d1117" />
+      <circle cx="114.2" cy="161.3" r="0.85" fill="#ffffff" />
+
+      <circle cx="135.2" cy="162.5" r="3.1" fill="#eab308" />
+      <ellipse cx="135.9" cy="162.5" rx="1.1" ry="2.2" fill="#0d1117" />
+      <circle cx="134.2" cy="161.3" r="0.85" fill="#ffffff" />
+    </g>
+
+    <!-- Prescription Glasses (thin frames + translucent clear lenses) -->
+    <line x1="97" y1="161.5" x2="106" y2="161.5" stroke="#8c959f" stroke-width="1.4" />
+    <rect x="106" y="156" width="16" height="13" rx="5.5" fill="#ffffff" fill-opacity="0.24" stroke="#8c959f" stroke-width="1.5" />
+    <path d="M 122 162 Q 124 159.5 126 162" fill="none" stroke="#8c959f" stroke-width="1.4" stroke-linecap="round" />
+    <rect x="126" y="156" width="16" height="13" rx="5.5" fill="#ffffff" fill-opacity="0.24" stroke="#8c959f" stroke-width="1.5" />
+    <!-- Subtle diagonal glass reflection -->
+    <line x1="109" y1="166" x2="112.5" y2="159.5" stroke="#ffffff" stroke-width="1.1" stroke-linecap="round" opacity="0.4" />
+    <line x1="129" y1="166" x2="132.5" y2="159.5" stroke="#ffffff" stroke-width="1.1" stroke-linecap="round" opacity="0.4" />
+
+    <!-- Cute Nose, Mouth & Whiskers -->
+    <polygon points="124,172 127.5,172 125.75,174.4" fill="#e06c9f" />
+    <path d="M 122 176.4 Q 124 178.4 125.75 176 Q 127.5 178.4 129.5 176.4" fill="none" stroke="#c9d1d9" stroke-width="1.2" stroke-linecap="round" />
+    <line x1="141" y1="170" x2="150" y2="169" stroke="#57606a" stroke-width="1.1" stroke-linecap="round" />
+    <line x1="141" y1="174" x2="150" y2="175" stroke="#57606a" stroke-width="1.1" stroke-linecap="round" />
+
+    <!-- Headset Earcup + Boom Microphone -->
+    <rect x="86" y="154" width="11" height="19" rx="4.5" fill="#bcc5ce" stroke="#8c959f" stroke-width="0.8" />
+    <rect x="94" y="156" width="3" height="15" rx="1.5" fill="#57606a" />
+    <circle cx="90.5" cy="163.5" r="1.7" fill="#0969da" />
+    <path d="M 91 172 Q 100 184, 117 179.5" fill="none" stroke="#bcc5ce" stroke-width="1.7" stroke-linecap="round" />
+    <ellipse cx="118.5" cy="179.2" rx="3" ry="2" fill="#bcc5ce" stroke="#8c959f" stroke-width="0.6" />
+    <circle cx="119.6" cy="179.2" r="0.9" fill="#1a7f37" />
+
+    <!-- Animated Typing Paws -->
+    <rect x="135" y="218" width="15" height="7" rx="3.5" fill="#181c23" stroke="#0d1117" stroke-width="1" class="paw-a" />
+    <rect x="148" y="220" width="15" height="7" rx="3.5" fill="#181c23" stroke="#0d1117" stroke-width="1" class="paw-b" />
+
+    <!-- Mechanical Keyboard -->
+    <rect x="142" y="227" width="46" height="6" rx="2" fill="#e6ebf1" stroke="#afb8c1" stroke-width="1" />
+    <line x1="146" y1="227" x2="184" y2="227" stroke="#0969da" stroke-width="1.4" stroke-dasharray="3 2.5" />
+
+    <!-- Desktop Monitor & Stand -->
+    <rect x="223" y="201" width="10" height="26" rx="1.5" fill="#afb8c1" />
+    <rect x="210" y="227" width="36" height="6" rx="2" fill="#e6ebf1" stroke="#afb8c1" stroke-width="1" />
+    <rect x="194" y="143" width="68" height="58" rx="6" fill="#e6ebf1" stroke="#afb8c1" stroke-width="1.2" />
+    <rect x="199" y="148" width="58" height="45" rx="3" fill="#1f2328" />
+    <!-- Monitor Power LED -->
+    <circle cx="255" cy="197" r="1.4" fill="#1a7f37" class="status-dot" />
+
+    <!-- Mini Code Lines on Monitor Screen -->
+    <rect x="204" y="154" width="16" height="2.6" rx="1.3" fill="#8250df" />
+    <rect x="223" y="154" width="22" height="2.6" rx="1.3" fill="#0969da" />
+    <rect x="208" y="161" width="26" height="2.6" rx="1.3" fill="#0a7e8c" />
+    <rect x="237" y="161" width="12" height="2.6" rx="1.3" fill="#57606a" />
+    <rect x="208" y="168" width="18" height="2.6" rx="1.3" fill="#1a7f37" />
+    <rect x="229" y="168" width="18" height="2.6" rx="1.3" fill="#9a6700" />
+    <rect x="204" y="175" width="30" height="2.6" rx="1.3" fill="#0969da" opacity="0.85" />
+    <rect x="204" y="183" width="9" height="2.8" rx="1.2" fill="#1a7f37" />
+    <rect x="216" y="182" width="4.5" height="5" rx="0.8" fill="#1a7f37" class="cursor" />
+    <text x="161" y="267" text-anchor="middle" class="mono micro" fill="#57606a">BIOMEDICAL · AI · SYSTEMS</text>
+
+    <!-- Static baseline signal -->
+    <path d="M 48 306 L 82 306 L 90 302 L 98 306 L 112 306 L 118 313 L 126 282 L 134 321 L 142 300 L 149 306 L 170 306 L 178 298 L 187 306 L 210 306 L 216 311 L 222 292 L 228 316 L 234 303 L 240 306 L 274 306" fill="none" stroke="#d8dee4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Animated sweep pulse -->
+    <path d="M 48 306 L 82 306 L 90 302 L 98 306 L 112 306 L 118 313 L 126 282 L 134 321 L 142 300 L 149 306 L 170 306 L 178 298 L 187 306 L 210 306 L 216 311 L 222 292 L 228 316 L 234 303 L 240 306 L 274 306" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="wave-active" />
+
+    <text x="161" y="344" text-anchor="middle" class="mono micro" fill="#6e7781">UFMS × UnB · EMG / Deep Learning</text>
+  </g>
+
+  <!-- Column Divider -->
+  <line x1="294" y1="100" x2="294" y2="348" stroke="#eaeef2" stroke-width="1" />
+
+  <!-- Right Column: Neofetch Profile Info -->
+  <g>
+    <text x="318" y="114" class="mono header">
+      <tspan fill="#1a7f37">peteryouseph</tspan><tspan fill="#57606a">@</tspan><tspan fill="#0969da">github</tspan>
+    </text>
+    <line x1="318" y1="125" x2="872" y2="125" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 3" />
+    <text x="318" y="148.0" class="mono key" fill="#0969da">Name</text>
+    <text x="402" y="148.0" class="mono muted" fill="#57606a">:</text>
+    <text x="416" y="148.0" class="mono val" fill="#1f2328">José Pedro Cândido Lopes Peres</text>
+    <text x="318" y="168.5" class="mono key" fill="#0969da">Role</text>
+    <text x="402" y="168.5" class="mono muted" fill="#57606a">:</text>
+    <text x="416" y="168.5" class="mono val" fill="#1f2328">Software Engineer &amp; M.Sc. Researcher</text>
+    <text x="318" y="189.0" class="mono key" fill="#0969da">Work</text>
+    <text x="402" y="189.0" class="mono muted" fill="#57606a">:</text>
+    <text x="416" y="189.0" class="mono val" fill="#1f2328">LEDES (SIGFAP) · UFMS/UnB Biomed Eng.</text>
+    <text x="318" y="209.5" class="mono key" fill="#0969da">Grad</text>
+    <text x="402" y="209.5" class="mono muted" fill="#57606a">:</text>
+    <text x="416" y="209.5" class="mono val" fill="#1f2328">M.Sc. CS (UFMS) · MBA Data (USP/ESALQ)</text>
+    <text x="318" y="230.0" class="mono key" fill="#0969da">B.Sc.</text>
+    <text x="402" y="230.0" class="mono muted" fill="#57606a">:</text>
+    <text x="416" y="230.0" class="mono val" fill="#1f2328">Computer Engineering · UFMS (2025)</text>
+    <text x="318" y="250.5" class="mono key" fill="#0969da">Location</text>
+    <text x="402" y="250.5" class="mono muted" fill="#57606a">:</text>
+    <text x="416" y="250.5" class="mono val" fill="#1f2328">Campo Grande, MS · Brazil</text>
+    <text x="318" y="271.0" class="mono key" fill="#0969da">Certs</text>
+    <text x="402" y="271.0" class="mono muted" fill="#57606a">:</text>
+    <text x="416" y="271.0" class="mono val" fill="#1f2328">AWS Cloud Practitioner · AI-Assisted Pro</text>
+    <text x="318" y="291.5" class="mono key" fill="#0969da">Focus</text>
+    <text x="402" y="291.5" class="mono muted" fill="#57606a">:</text>
+    <text x="416" y="291.5" class="mono val" fill="#1f2328">Full-Stack · AI/ML · Data · Biomed Signals</text>
+    <text x="318" y="312.0" class="mono key" fill="#0969da">Languages</text>
+    <text x="402" y="312.0" class="mono muted" fill="#57606a">:</text>
+    <text x="416" y="312.0" class="mono val" fill="#1f2328">Portuguese · English (Adv) · Spanish (Int)</text>
+    <rect x="318" y="334" width="24" height="12" rx="3" fill="#24292f" />
+    <rect x="348" y="334" width="24" height="12" rx="3" fill="#cf222e" />
+    <rect x="378" y="334" width="24" height="12" rx="3" fill="#1a7f37" />
+    <rect x="408" y="334" width="24" height="12" rx="3" fill="#9a6700" />
+    <rect x="438" y="334" width="24" height="12" rx="3" fill="#0969da" />
+    <rect x="468" y="334" width="24" height="12" rx="3" fill="#8250df" />
+    <rect x="498" y="334" width="24" height="12" rx="3" fill="#0a7e8c" />
+    <rect x="528" y="334" width="24" height="12" rx="3" fill="#6e7781" />
+  </g>
+
+  <!-- Bottom Interactive Prompt -->
+  <line x1="28" y1="364" x2="872" y2="364" stroke="#eaeef2" stroke-width="1" />
+  <text x="28" y="389" class="mono cmd">
+    <tspan fill="#1a7f37" font-weight="700">peteryouseph</tspan><tspan fill="#57606a">@</tspan><tspan fill="#0969da" font-weight="700">portfolio</tspan><tspan fill="#57606a">:</tspan><tspan fill="#8250df" font-weight="700">~</tspan><tspan fill="#57606a">$ </tspan><tspan fill="#6e7781">ls -la ./sections </tspan><tspan fill="#1a7f37" class="cursor">█</tspan>
+  </text>
+  <text x="872" y="389" text-anchor="end" class="mono micro" fill="#6e7781">expand commands below to explore ↓</text>
+</svg>

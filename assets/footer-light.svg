@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 42" width="900" height="42" role="img" aria-label="Terminal status bar">
+  <title>Terminal Status Bar</title>
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 11.5px;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    .dot { animation: pulseDot 2.4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .dot { animation: none; }
+    }
+  </style>
+
+  <rect x="4" y="4" width="892" height="34" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Mode Badge -->
+  <rect x="12" y="10" width="66" height="22" rx="5" fill="#dafbe1" stroke="#4ac26b" stroke-width="0.8" />
+  <circle cx="24" cy="21" r="3" fill="#1a7f37" class="dot" />
+  <text x="33" y="24.5" class="mono" font-weight="700" fill="#1a7f37">MAIN</text>
+
+  <!-- Left Info -->
+  <text x="92" y="25" class="mono" fill="#57606a">
+    <tspan fill="#1f2328" font-weight="600">peteryouseph@ufms</tspan><tspan fill="#6e7781"> │ </tspan><tspan fill="#0969da">AI · Data · Full-Stack · Biomed</tspan>
+  </text>
+
+  <!-- Right Prompt -->
+  <text x="880" y="25" text-anchor="end" class="mono" fill="#57606a">
+    <tspan fill="#6e7781">EOF · </tspan><tspan fill="#1f2328">thanks for visiting </tspan><tspan fill="#1a7f37" class="cursor">█</tspan>
+  </text>
+</svg>
