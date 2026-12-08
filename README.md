@@ -26,7 +26,7 @@ Computer Engineer (**UFMS**), **M.Sc. candidate in Computer Science** focusing o
 
 | Project | Domain | Stack | Summary |
 | :--- | :--- | :--- | :--- |
-| [**`LH-Nautical-Dashboard`**](https://github.com/PeterYouseph/LH-Nautical-Dashboard) | Data Analytics | `Python` `Jupyter` | Executive business dashboard with KPIs, high-value customer analysis, and demand forecasting. |
+| [**`nautical-analytics-dashboard`**](https://github.com/PeterYouseph/nautical-analytics-dashboard) | Data Science & SWE | `Python` `scikit-learn` `Streamlit` `Docker` | End-to-end commercial BI, multi-model demand forecasting (-36% MAE vs. naive), and cosine-similarity recommender. |
 | [**`EmotePet-API`**](https://github.com/PeterYouseph/EmotePet-API) | Cloud & AI | `Python` `AWS Rekognition` `Bedrock` `S3` | Serverless API detecting pets/humans in S3 images and generating care insights via Bedrock & CloudWatch. |
 | [**`AWS-Hotel-Classification-Inference`**](https://github.com/PeterYouseph/AWS-Hotel-Classification-Inference) | Machine Learning | `Jupyter` `AWS SageMaker` `API Gateway` | End-to-end ML inference pipeline classifying hotel bookings into price tiers via SageMaker. |
 | [**`AWS-Chatbot-TTS`**](https://github.com/PeterYouseph/AWS-Chatbot-TTS) | Cloud & AI | `Python` `Amazon Polly` `S3` | Text-to-Speech service converting text to audio streams and publishing outputs to AWS S3. |
