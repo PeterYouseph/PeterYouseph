@@ -27,7 +27,7 @@ Computer Engineer (**UFMS**), **M.Sc. candidate in Computer Science** focusing o
 | Project | Domain | Stack | Summary |
 | :--- | :--- | :--- | :--- |
 | [**`nautical-analytics-dashboard`**](https://github.com/PeterYouseph/nautical-analytics-dashboard) | Data Science & SWE | `Python` `scikit-learn` `Streamlit` `Docker` | End-to-end commercial BI, multi-model demand forecasting (-36% MAE vs. naive), and cosine-similarity recommender. |
-| [**`EmotePet-API`**](https://github.com/PeterYouseph/EmotePet-API) | Cloud & AI | `Python` `AWS Rekognition` `Bedrock` `S3` | Serverless API detecting pets/humans in S3 images and generating care insights via Bedrock & CloudWatch. |
+| [**`EmotePet-API`**](https://github.com/PeterYouseph/EmotePet-API) | Cloud & GenAI | `FastAPI` `AWS Rekognition` `Bedrock` `Docker` | Multimodal AI API for facial emotion & pet breed detection with multi-model Bedrock (Nova/Claude/Llama) care tips. |
 | [**`AWS-Hotel-Classification-Inference`**](https://github.com/PeterYouseph/AWS-Hotel-Classification-Inference) | Machine Learning | `Jupyter` `AWS SageMaker` `API Gateway` | End-to-end ML inference pipeline classifying hotel bookings into price tiers via SageMaker. |
 | [**`AWS-Chatbot-TTS`**](https://github.com/PeterYouseph/AWS-Chatbot-TTS) | Cloud & AI | `Python` `Amazon Polly` `S3` | Text-to-Speech service converting text to audio streams and publishing outputs to AWS S3. |
 | [**`emg_export`**](https://github.com/PeterYouseph/emg_export) | Biomedical | `Python` `EDF/CSV` | Desktop utility for converting `.edf` (European Data Format) biomedical signals into `.csv`. |
