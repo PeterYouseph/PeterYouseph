@@ -26,11 +26,11 @@ Computer Engineer (**UFMS**), **M.Sc. candidate in Computer Science** focusing o
 
 | Project | Domain | Stack | Summary |
 | :--- | :--- | :--- | :--- |
-| [**`nautical-analytics-dashboard`**](https://github.com/PeterYouseph/nautical-analytics-dashboard) | Data Science & SWE | `Python` `scikit-learn` `Streamlit` `Docker` | End-to-end commercial BI, multi-model demand forecasting (-36% MAE vs. naive), and cosine-similarity recommender. |
-| [**`EmotePet-API`**](https://github.com/PeterYouseph/EmotePet-API) | Cloud & GenAI | `FastAPI` `AWS Rekognition` `Bedrock` `Docker` | Multimodal AI API for facial emotion & pet breed detection with multi-model Bedrock (Nova/Claude/Llama) care tips. |
-| [**`AWS-Hotel-Classification-Inference`**](https://github.com/PeterYouseph/AWS-Hotel-Classification-Inference) | MLOps & ML | `Python` `XGBoost` `FastAPI` `SageMaker` `Docker` | End-to-end hotel price-tier classification pipeline (83.1% Kaggle accuracy) with multi-backend local/S3/SageMaker serving. |
-| [**`AWS-Chatbot-TTS`**](https://github.com/PeterYouseph/AWS-Chatbot-TTS) | Cloud & AI | `Python` `Amazon Polly` `S3` | Text-to-Speech service converting text to audio streams and publishing outputs to AWS S3. |
-| [**`emg_export`**](https://github.com/PeterYouseph/emg_export) | Biomedical & AI Agents | `Python` `MCP` `FastAPI` `SciPy` `Docker` | Agent-ready EMG (`.edf`) signal QC, DSP preprocessing, burst detection, and verified export via MCP server & REST gateway. |
+| [**`nautical-analytics-dashboard`**](https://github.com/PeterYouseph/nautical-analytics-dashboard) | Data Science & SWE | `Python` `scikit-learn` `Parquet` `Streamlit` `Docker` | Commercial BI, multi-model demand forecasting (-36% MAE vs. naive), sparse CSR top-K recommender (10x fewer edges), and Parquet/selective ETL. |
+| [**`EmotePet-API`**](https://github.com/PeterYouseph/EmotePet-API) | Cloud & GenAI | `FastAPI` `AWS Rekognition` `Bedrock` `Docker` | Multimodal AI API for emotion & pet breed detection with multi-model Bedrock (Nova/Claude/Llama), parallel AWS fan-out, and LRU+TTL caching. |
+| [**`AWS-Hotel-Classification-Inference`**](https://github.com/PeterYouseph/AWS-Hotel-Classification-Inference) | MLOps & ML | `Python` `XGBoost` `FastAPI` `SageMaker` `Docker` | Hotel price-tier ML pipeline (83.1% Kaggle acc., 31k rec/s vectorized batch serving), local/S3/SageMaker backends, background audit, and `/metrics` drift telemetry. |
+| [**`AWS-Chatbot-TTS`**](https://github.com/PeterYouseph/AWS-Chatbot-TTS) | Cloud & AI | `Python` `Amazon Polly` `Lex` `S3` | Serverless Text-to-Speech & conversational AI pipeline converting text to audio via Amazon Polly and publishing to S3. |
+| [**`emg_export`**](https://github.com/PeterYouseph/emg_export) | Biomedical & AI Agents | `Python` `MCP` `FastAPI` `SciPy` `Parquet` `Docker` | Agent-ready EMG (`.edf`) signal QC, DSP, burst detection, multi-core batch & Zstd Parquet export via MCP server & non-blocking REST gateway. |
 | [**`TP_Compiladores`**](https://github.com/PeterYouseph/TP_Compiladores) | Systems | `C++` | Complete compiler implementation for the `"C--"` language. |
 
 ---
@@ -119,7 +119,7 @@ TOPICS  : • Electrical / EMG biomedical signal acquisition & processing
           • Deep Learning & Convolutional Neural Networks (CNNs)
           • Electronic systems analysis & instrumentation
           • Effectiveness analysis in physical & occupational therapy
-TOOLING : Python · R · Jupyter · .edf/.csv pipelines (see: emg_export)
+TOOLING : Python · R · Jupyter · .edf/.csv/.parquet pipelines (see: emg_export)
 ```
 
 </details>
@@ -135,9 +135,8 @@ TOOLING : Python · R · Jupyter · .edf/.csv pipelines (see: emg_export)
 | [**`Alarm-System-MCU-F040`**](https://github.com/PeterYouseph/Alarm-System-MCU-F040) | `C` | Embedded alarm system firmware for the F040 microcontroller. |
 | [**`labHardware-TP`**](https://github.com/PeterYouseph/labHardware-TP) | `VHDL` | Hardware modeling of a System-on-a-Chip (SoC). |
 | [**`jera-desafio-tecnico-devweb`**](https://github.com/PeterYouseph/jera-desafio-tecnico-devweb) | `TypeScript` `Next.js` `MUI` | Pomodoro Timer web application built with React, Next.js, and MUI. |
-| [**`This-day-in-Space-Compass`**](https://github.com/PeterYouseph/This-day-in-Space-Compass) | `JavaScript` | Web app exploring historical space events by date or range. |
+| [**`This-day-in-Space-Compass`**](https://github.com/PeterYouseph/This-day-in-Space-Compass) | `JavaScript` `Docker` | Web app exploring historical space events by date or range. |
 | [**`article_to_audio`**](https://github.com/PeterYouseph/article_to_audio) | `Python` `Jupyter` | Utility converting `.pdf` articles into `.mp3` audio. |
-| [**`supermarketSystem`**](https://github.com/PeterYouseph/supermarketSystem) | `Java` | Object-oriented supermarket management system. |
 
 </details>
 
