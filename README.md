@@ -18,20 +18,39 @@
 
 ### `❯ whoami`
 
-Computer Engineer (**UFMS**), **M.Sc. candidate in Computer Science** focusing on AI, Machine Learning, and healthcare applications, and **MBA in Data Analytics** candidate (**USP/ESALQ**). Currently working as a **Software Engineer at LEDES** (SIGFAP) and **Scientific Researcher** in Biomedical Engineering (**UFMS × UnB**), bridging full-stack product engineering, cloud AI/automation, and biomedical signal processing.
+Computer Engineer (**UFMS**), **M.Sc. candidate in Computer Science** focusing on AI, Machine Learning, and healthcare applications, and **MBA in Data Analytics** candidate (**USP/ESALQ**). Currently working as a **Software Engineer at LEDES** (SIGFAP) and **Scientific Researcher** in Biomedical Engineering (**UFMS × UnB**), co-author of **INPI-registered sEMG biomedical software** and active in **CBSoft** software engineering research — bridging **AI Forward Deployed Engineering**, **Data Science / ML**, and **production Software Engineering**.
 
 ---
 
-### `❯ ls -la ~/projects --featured`
+### `❯ ls -la ~/projects --featured --by-lens`
 
-| Project | Domain | Stack | Summary |
+#### 1 · AI & Forward Deployed Engineering (Agents · MCP · GenAI · Observability)
+
+| Project | Stack | Key Metrics & Architecture | Demo / Docs |
 | :--- | :--- | :--- | :--- |
-| [**`nautical-analytics-dashboard`**](https://github.com/PeterYouseph/nautical-analytics-dashboard) | Data Science & SWE | `Python` `scikit-learn` `Parquet` `Streamlit` `Docker` | Commercial BI, multi-model demand forecasting (-36% MAE vs. naive), sparse CSR top-K recommender (10x fewer edges), and Parquet/selective ETL. |
-| [**`EmotePet-API`**](https://github.com/PeterYouseph/EmotePet-API) | Cloud & GenAI | `FastAPI` `AWS Rekognition` `Bedrock` `Docker` | Multimodal AI API for emotion & pet breed detection with multi-model Bedrock (Nova/Claude/Llama), parallel AWS fan-out, and LRU+TTL caching. |
-| [**`AWS-Hotel-Classification-Inference`**](https://github.com/PeterYouseph/AWS-Hotel-Classification-Inference) | MLOps & ML | `Python` `XGBoost` `FastAPI` `SageMaker` `Docker` | Hotel price-tier ML pipeline (83.1% Kaggle acc., 31k rec/s vectorized batch serving), local/S3/SageMaker backends, background audit, and `/metrics` drift telemetry. |
-| [**`AWS-Chatbot-TTS`**](https://github.com/PeterYouseph/AWS-Chatbot-TTS) | Cloud & AI | `Python` `Amazon Polly` `Lex` `S3` | Serverless Text-to-Speech & conversational AI pipeline converting text to audio via Amazon Polly and publishing to S3. |
-| [**`emg_export`**](https://github.com/PeterYouseph/emg_export) | Biomedical & AI Agents | `Python` `MCP` `FastAPI` `SciPy` `Parquet` `Docker` | Agent-ready EMG (`.edf`) signal QC, DSP, burst detection, multi-core batch & Zstd Parquet export via MCP server & non-blocking REST gateway. |
-| [**`TP_Compiladores`**](https://github.com/PeterYouseph/TP_Compiladores) | Systems | `C++` | Complete compiler implementation for the `"C--"` language. |
+| [**`emg_export`**](https://github.com/PeterYouseph/emg_export) | `Python` `MCP` `FastAPI` `OTel` `SciPy` `Parquet` `Docker` | Agent-ready `.edf` sEMG QC/DSP toolkit with MCP JSON-RPC 2.0 server, non-blocking FastAPI gateway, OpenTelemetry spans (`/v1/telemetry/summary`), **8/8 (100%) deterministic MCP safety evals**, Zstd Parquet & multi-core cohort batching. | [ADR-0001](https://github.com/PeterYouseph/emg_export/blob/main/docs/adr/0001-pure-python-edf-and-mcp-architecture.md) · `Render blueprint` |
+| [**`EmotePet-API`**](https://github.com/PeterYouseph/EmotePet-API) | `FastAPI` `AWS Rekognition` `Bedrock` `Docker` | Multimodal AI API for emotion & pet breed detection with multi-model Bedrock routing (Nova/Claude/Llama), parallel AWS fan-out, and LRU+TTL caching. | `Docker / Swagger` |
+| [**`AWS-Chatbot-TTS`**](https://github.com/PeterYouseph/AWS-Chatbot-TTS) | `Python` `Amazon Polly` `Lex` `S3` | Serverless Text-to-Speech & conversational AI pipeline converting text to audio via Amazon Polly and publishing artifacts to S3. | `Serverless / AWS` |
+
+> *In progress (Flagship #1): `EvidenceGate` — HealthTech/RegTech hybrid `pgvector` RAG + citation-verifier + MCP + HITL compliance copilot (live demo URL slot reserved).*
+
+#### 2 · Data Science & Machine Learning (Forecasting · Serving · Drift Telemetry)
+
+| Project | Stack | Key Metrics & Architecture | Demo / Docs |
+| :--- | :--- | :--- | :--- |
+| [**`AWS-Hotel-Classification-Inference`**](https://github.com/PeterYouseph/AWS-Hotel-Classification-Inference) | `Python` `XGBoost` `FastAPI` `SageMaker` `Docker` | Hotel price-tier ML pipeline achieving **83.1% Kaggle accuracy** and **31k rec/s** vectorized batch serving across local/S3/SageMaker backends with background audit and `/metrics` drift telemetry. | `Docker / FastAPI` |
+| [**`nautical-analytics-dashboard`**](https://github.com/PeterYouseph/nautical-analytics-dashboard) | `Python` `scikit-learn` `Parquet` `Streamlit` `Docker` | Commercial BI & ML suite with multi-model demand forecasting (**-36% MAE** vs. naive baseline), sparse CSR top-K recommender (**10× fewer graph edges**), and selective Parquet ETL. | `Streamlit / Docker` |
+
+> *In progress (Flagship #2): `MyoCausal-ML` — Clinical sEMG PyTorch/ONNX deep learning + CUPED/DoWhy/EconML causal rehabilitation platform (live demo URL slot reserved).*
+
+#### 3 · Systems & Software Engineering (Cross-Platform Tooling · Compilers · Low-Level)
+
+| Project | Stack | Key Metrics & Architecture | Demo / Docs |
+| :--- | :--- | :--- | :--- |
+| [**`spotdeck`**](https://github.com/PeterYouseph/spotdeck) | `Python` `TUI` `SQLite` `SSE` `OAuth PKCE` | Zero-infrastructure cross-platform terminal music cockpit (**Linux, WSL2, macOS, Windows**) supporting **8 music services** (Spotify, Audius, Radio Browser, Local, Archive, YouTube, Subsonic, Jellyfin), adaptive per-service UX, embedded SSE Web Speaker, and local SQLite Wrapped analytics. | `spotdeck --demo` |
+| [**`TP_Compiladores`**](https://github.com/PeterYouseph/TP_Compiladores) | `C++` | Complete compiler implementation for the `"C--"` language covering lexical analysis, syntax parsing, AST construction, semantic validation, and code generation. | `CLI / Source` |
+
+> *In progress (Flagship #3): `StreamGuard` — Event-driven ingestion, transactional outbox/DLQ, DuckDB/dbt lakehouse & k6/OTel SRE suite (live demo URL slot reserved).*
 
 ---
 
@@ -42,15 +61,15 @@ Computer Engineer (**UFMS**), **M.Sc. candidate in Computer Science** focusing o
 primary   = ["Python", "TypeScript", "JavaScript", "C", "C++"]
 secondary = ["Dart", "Java", "R", "VHDL", "SQL"]
 
-[web_and_mobile]
-frontend  = ["React", "Next.js", "Flutter", "Tailwind CSS", "MUI"]
-backend   = ["REST APIs", "System Integrations", "Workflow Automation"]
-design    = ["UX/UI Design", "Figma", "Usability Testing"]
-
-[ai_data_and_cloud]
-ai_ml     = ["Deep Learning (CNNs)", "Biomedical Signal Processing", "Prompt Engineering"]
-analytics = ["Data Analysis", "Data Visualization", "Business Intelligence", "Jupyter"]
+[ai_fde_and_ml]
+agents    = ["MCP (JSON-RPC 2.0)", "OpenAI/Gemini Function Calling", "Deterministic Evals", "OpenTelemetry"]
+ai_ml     = ["Deep Learning (CNNs)", "Biomedical sEMG DSP", "XGBoost / scikit-learn", "Prompt Engineering"]
+analytics = ["Data Analysis", "Statistical Modeling", "Parquet / SQLite", "Business Intelligence"]
 aws       = ["SageMaker", "Bedrock", "Rekognition", "Polly", "Lex", "Comprehend", "S3", "CloudWatch"]
+
+[software_engineering]
+backend   = ["FastAPI", "REST / SSE APIs", "System Integrations", "Docker", "GitHub Actions CI/CD"]
+frontend  = ["React", "Next.js", "Flutter", "Tailwind CSS", "MUI", "UX/UI & Figma"]
 ```
 
 ---
@@ -69,8 +88,8 @@ aws       = ["SageMaker", "Bedrock", "Rekognition", "Polly", "Lex", "Comprehend"
 │
 * 2023-04 .. present  Scientific Researcher @ UFMS × UnB
 │                     Electronics & Communication group — Biomedical Engineering,
-│                     electromedicine, electrical/EMG signal processing, CNNs, and
-│                     physical/occupational therapy effectiveness analysis.
+│                     INPI-registered sEMG software, electrical/EMG signal processing,
+│                     CNNs, and physical/occupational therapy effectiveness analysis.
 │
 * 2025-09 .. 2026-03  Software Engineer / Full-Stack & Automation Engineer @ Keros
 │                     Built web applications, REST APIs, databases, system integrations,
@@ -88,7 +107,7 @@ aws       = ["SageMaker", "Bedrock", "Rekognition", "Polly", "Lex", "Comprehend"
 </details>
 
 <details>
-<summary><code>$ cat ~/education_and_certs.md</code> — Academic Background &amp; Certifications</summary>
+<summary><code>$ cat ~/education_and_certs.md</code> — Academic Background, IP &amp; Certifications</summary>
 
 <br>
 
@@ -99,7 +118,9 @@ aws       = ["SageMaker", "Bedrock", "Rekognition", "Polly", "Lex", "Comprehend"
   - Focus: Data analysis, statistical methods, data visualization, and business intelligence.
 - **B.Sc. in Computer Engineering** — *Federal University of Mato Grosso do Sul (UFMS)* · `Mar 2020 – Jul 2025`
 
-**Certifications & Achievements**
+**Research, Software IP & Achievements**
+- **INPI-Registered sEMG Biomedical Software** — *UFMS × UnB Biomedical Engineering Research Group*
+- **CBSoft (Brazilian Conference on Software)** — *Academic & software engineering research community involvement*
 - **AWS Certified Cloud Practitioner** — *Amazon Web Services* (`Aug 2024 – Aug 2027`)
 - **AI-Assisted Certified Professional** — *Compass.UOL* (`Jul 2024`)
 - **22nd Brazilian Olympiad in Informatics (OBI 2020)** — Senior Level Competitor
@@ -108,14 +129,15 @@ aws       = ["SageMaker", "Bedrock", "Rekognition", "Polly", "Lex", "Comprehend"
 </details>
 
 <details>
-<summary><code>$ cat ~/research/biomed.txt</code> — Biomedical Engineering &amp; AI Research</summary>
+<summary><code>$ cat ~/research/biomed.txt</code> — Biomedical Engineering, IP &amp; AI Research</summary>
 
 <br>
 
 ```text
 GROUP   : Electronics and Communication Research Group (UFMS × UnB)
 DOMAIN  : Biomedical Engineering · Electromedicine · Healthcare AI
-TOPICS  : • Electrical / EMG biomedical signal acquisition & processing
+IP/CONF : INPI-registered sEMG software · CBSoft research involvement
+TOPICS  : • Electrical / sEMG biomedical signal acquisition, QC & DSP
           • Deep Learning & Convolutional Neural Networks (CNNs)
           • Electronic systems analysis & instrumentation
           • Effectiveness analysis in physical & occupational therapy
