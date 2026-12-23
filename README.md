@@ -28,11 +28,10 @@ Computer Engineer (**UFMS**), **M.Sc. candidate in Computer Science** focusing o
 
 | Project | Stack | Key Metrics & Architecture | Demo / Docs |
 | :--- | :--- | :--- | :--- |
+| [**`evidence-gate`**](https://github.com/PeterYouseph/evidence-gate) | `Python` `FastAPI` `React` `TypeScript` `MCP` `pgvector` `Terraform` | Medical Device & AI Regulatory Compliance Copilot (FDA 510(k)/SaMD/PCCP, EU MDR/AI Act, NIST AI RMF) with hybrid Dense+BM25 RRF retrieval, deterministic citation verifier (**1.00 faithfulness**, **1.00 abstention**, **0.98 context recall** across **64 gold/adversarial evals**), PII/injection guardrails, HITL gap-to-eval triage, **93.8% test coverage**, and Terraform AWS IaC. | [Architecture](https://github.com/PeterYouseph/evidence-gate/blob/main/docs/architecture.md) · [Case Study](https://github.com/PeterYouseph/evidence-gate/blob/main/docs/case-study.md) |
 | [**`emg_export`**](https://github.com/PeterYouseph/emg_export) | `Python` `MCP` `FastAPI` `OTel` `SciPy` `Parquet` `Docker` | Agent-ready `.edf` sEMG QC/DSP toolkit with built-in waveform/FFT Web Playground, MCP JSON-RPC 2.0 server, hardened FastAPI gateway, OpenTelemetry spans, **8/8 (100%) deterministic MCP safety evals**, Zstd Parquet & multi-core cohort batching. | [Live Playground](https://emg-export-agent-api.onrender.com/) · [Docs](https://peteryouseph.github.io/emg_export/) · [PyPI](https://pypi.org/project/emg-export/) |
 | [**`EmotePet-API`**](https://github.com/PeterYouseph/EmotePet-API) | `FastAPI` `AWS Rekognition` `Bedrock` `Docker` | Multimodal AI API for emotion & pet breed detection with multi-model Bedrock routing (Nova/Claude/Llama), parallel AWS fan-out, and LRU+TTL caching. | `Docker / Swagger` |
 | [**`AWS-Chatbot-TTS`**](https://github.com/PeterYouseph/AWS-Chatbot-TTS) | `Python` `Amazon Polly` `Lex` `S3` | Serverless Text-to-Speech & conversational AI pipeline converting text to audio via Amazon Polly and publishing artifacts to S3. | `Serverless / AWS` |
-
-> *In progress (Flagship #1): `EvidenceGate` — HealthTech/RegTech hybrid `pgvector` RAG + citation-verifier + MCP + HITL compliance copilot (live demo URL slot reserved).*
 
 #### 2 · Data Science & Machine Learning (Forecasting · Serving · Drift Telemetry)
 
